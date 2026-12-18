@@ -8,10 +8,10 @@
 
 <table>
 <tr>
-<td width="25%" align="center"><a href="https://github.com/zc1q84zc-boop/research-showcase/blob/main/demos/december/sharpa-handoff.mp4"><img width="100%" src="media/sharpa.gif" alt="Sharpa 软瓶转动仿真，中指和无名指交替驱动"><br><b>Sharpa</b></a><br>换指接力</td>
-<td width="25%" align="center"><a href="https://github.com/zc1q84zc-boop/research-showcase/blob/main/demos/december/wuji-starts.mp4"><img width="100%" src="media/wuji.gif" alt="Wuji2 从基准侧握起点转动圆柱"><br><b>Wuji2</b></a><br>手内转瓶</td>
-<td width="25%" align="center"><a href="https://github.com/zc1q84zc-boop/research-showcase/blob/main/projects/kuavo-rgbd.md"><img width="100%" src="media/kuavo.gif" alt="Kuavo 固定工位相机记录五件物料逐一取出，最后确认空箱"><br><b>Kuavo × YUBI</b></a><br>逐件复扫</td>
-<td width="25%" align="center"><a href="https://github.com/zc1q84zc-boop/research-showcase/blob/main/demos/stairs_up_12.mp4"><img width="100%" src="media/b2.gif" alt="Unitree B2 在 MuJoCo 中走上 12 厘米台阶"><br><b>Unitree B2</b></a><br>楼梯行走</td>
+<td width="25%" align="center"><a href="https://github.com/zc1q84zc-boop/research-showcase/blob/main/demos/december/sharpa-handoff.mp4"><img width="205" src="media/sharpa.webp" alt="Sharpa 软瓶转动仿真，中指和无名指交替驱动"><br><b>Sharpa</b></a><br>换指接力</td>
+<td width="25%" align="center"><a href="https://github.com/zc1q84zc-boop/research-showcase/blob/main/demos/december/wuji-starts.mp4"><img width="205" src="media/wuji.webp" alt="Wuji2 从基准侧握起点转动圆柱"><br><b>Wuji2</b></a><br>手内转瓶</td>
+<td width="25%" align="center"><a href="https://github.com/zc1q84zc-boop/research-showcase/blob/main/projects/kuavo-rgbd.md"><img width="205" src="media/kuavo.webp" alt="Kuavo 固定工位相机记录五件物料逐一取出，最后确认空箱"><br><b>Kuavo × YUBI</b></a><br>逐件复扫</td>
+<td width="25%" align="center"><a href="https://github.com/zc1q84zc-boop/research-showcase/blob/main/demos/stairs_up_12.mp4"><img width="205" src="media/b2.webp" alt="Unitree B2 在 MuJoCo 中走上 12 厘米台阶"><br><b>Unitree B2</b></a><br>楼梯行走</td>
 </tr>
 </table>
 
